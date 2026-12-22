@@ -40,7 +40,6 @@ O projeto tem como base o **caso 4.1 — Classificação de Mensagens** e o ampl
 | IA             | **Google Gemini** (API REST, saída em JSON) |
 | Back-end       | **Python 3.12 + FastAPI**                   |
 | Automação      | **n8n** (3 fluxos)                          |
-| Infraestrutura | **Docker + Docker Compose**                 |
 
 ## 5. Funcionamento do Sistema
 
